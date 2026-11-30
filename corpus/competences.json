@@ -1,0 +1,22 @@
+[
+  { "code": "C1", "type": "technique", "libelle": "Installer et configurer son environnement de travail en fonction du projet" },
+  { "code": "C2", "type": "technique", "libelle": "Développer des interfaces utilisateur" },
+  { "code": "C3", "type": "technique", "libelle": "Développer des composants métier" },
+  { "code": "C4", "type": "technique", "libelle": "Contribuer à la gestion d'un projet informatique" },
+  { "code": "C5", "type": "technique", "libelle": "Analyser les besoins et maquetter une application" },
+  { "code": "C6", "type": "technique", "libelle": "Définir l'architecture logicielle d'une application" },
+  { "code": "C7", "type": "technique", "libelle": "Concevoir et mettre en place une base de données relationnelle" },
+  { "code": "C8", "type": "technique", "libelle": "Développer des composants d'accès aux données SQL et NoSQL" },
+  { "code": "C9", "type": "technique", "libelle": "Préparer et exécuter les plans de tests d'une application" },
+  { "code": "C10", "type": "technique", "libelle": "Préparer et documenter le déploiement d'une application" },
+  { "code": "C11", "type": "technique", "libelle": "Contribuer à la mise en production dans une démarche DevOps" },
+  { "code": "CT1", "type": "transversale", "libelle": "Planifier le travail à effectuer individuellement et en équipe" },
+  { "code": "CT2", "type": "transversale", "libelle": "Contribuer au pilotage de l'organisation du travail individuel et collectif" },
+  { "code": "CT3", "type": "transversale", "libelle": "Définir le périmètre d'un problème rencontré en adoptant une démarche inductive" },
+  { "code": "CT4", "type": "transversale", "libelle": "Rechercher de façon méthodique des pistes de résolution au problème rencontré" },
+  { "code": "CT5", "type": "transversale", "libelle": "Partager la solution adoptée en utilisant les moyens de partage de connaissance" },
+  { "code": "CT6", "type": "transversale", "libelle": "Présenter un travail réalisé en synthétisant ses résultats et sa démarche" },
+  { "code": "CT7", "type": "transversale", "libelle": "Se familiariser avec les codes et la culture propres à son environnement professionnel" },
+  { "code": "CT8", "type": "transversale", "libelle": "Interagir dans un contexte professionnel de façon respectueuse et constructive" },
+  { "code": "CT9", "type": "transversale", "libelle": "Faciliter un temps de travail collectif" }
+]

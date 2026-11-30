@@ -1,0 +1,16 @@
+services:
+  mongo:
+    # Image MongoDB officielle « Atlas local » : MongoDB 8 en replica set mono-nœud,
+    # avec la recherche Atlas (Atlas Search / Atlas Vector Search) disponible en local.
+    image: mongodb/mongodb-atlas-local:8.0
+    container_name: brieflab-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+      - mongo-config:/data/configdb
+    restart: unless-stopped
+
+volumes:
+  mongo-data:
+  mongo-config:
