@@ -10,6 +10,27 @@ const envSchema = z.object({
   JWT_SECRET: z.string().min(1, 'JWT_SECRET est obligatoire'),
   JWT_EXPIRES_IN: z.string().default('1d'),
   CORS_ORIGIN: z.string().default('http://localhost:5173'),
+
+  
+  AI_PROVIDER: z.enum(['google', 'mock']).default('mock'),
+  GOOGLE_GENERATIVE_AI_API_KEY: z.string().optional(),
+  AI_GENERATION_MODEL: z.string().trim().min(1)
+                        .default('gemini-3.1-flash-lite'),
+  AI_EMBEDDING_MODEL: z.string().trim().min(1)
+                        .default('gemini-embedding-001'),
+}).superRefine((data, ctx) => {
+
+  if (
+    data.AI_PROVIDER === 'google' &&
+    !data.GOOGLE_GENERATIVE_AI_API_KEY?.trim()
+  ) {
+    ctx.addIssue({
+      code: 'custom',
+      path: ['GOOGLE_GENERATIVE_AI_API_KEY'],
+      message: 'La clé API Google est obligatoire en mode google',
+    });
+  }
+
 });
 
 const parsed = envSchema.safeParse(process.env);
