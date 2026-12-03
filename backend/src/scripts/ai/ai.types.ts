@@ -1,6 +1,5 @@
 export interface GenerateParams {
     prompt: string,
-    system: string
 }
 
 export interface GenerateTextResult {

@@ -21,7 +21,6 @@ export class GoogleProvider implements AIProvider {
          const result = await generateText({
             model: this.google(env.AI_GENERATION_MODEL),
             prompt: params.prompt,
-            system: params.system,
             maxRetries: 2,
         });
 
